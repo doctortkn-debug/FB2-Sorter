@@ -32,7 +32,7 @@ class Restore(unittest.TestCase):
         result=self.restore_fixture(self.snap,self.copy,self.new,lang='en');self.assertEqual(result['verified_exports'],1)
         self.assertEqual((self.snap/'state.sqlite3').read_bytes(),original);self.assertEqual(self.p.read_bytes(),raw)
         with contextlib.closing(sqlite3.connect(self.new/'state.sqlite3')) as db:
-            cfg=dict(db.execute('select k,v from config'));self.assertEqual(cfg['destination'],str(self.copy));self.assertEqual(cfg['destination_volume'],volume_identity(self.copy))
+            cfg=dict(db.execute('select k,v from config'));self.assertTrue(Path(cfg['destination']).samefile(self.copy));self.assertEqual(cfg['destination_volume'],volume_identity(self.copy))
         self.assertEqual(Engine(self.src,self.copy,self.new,workers=1,limit=100_000_000,reserve=0).run('verify')['issues'],0)
         with self.assertRaises(ValueError):self.restore_fixture(self.snap,self.copy,self.new)
     def test_modified(self):
