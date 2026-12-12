@@ -1,5 +1,11 @@
 # Changelog
 
+## 4.1 RC3
+- Explicit UTF-8 decoding in run-summary regression tests on Windows.
+- Isolate synthetic snapshot restoration fixtures from the Windows separate-drive policy; add a separate negative test of that safety rule. Production restoration logic is unchanged.
+- Release labels and bilingual documentation refreshed; database schema and error-review versions unchanged.
+- Windows CI revalidation and real two-volume restoration remain pending.
+
 ## 4.1 RC2
 - Independent error-review version and retry of old failed FB2s.
 - Local deterministic preparation failures and size mismatches deferred without stopping unrelated writes; integrity failures remain blocking.

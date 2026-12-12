@@ -22,7 +22,7 @@ class RC2(unittest.TestCase):
     def archive(self,items):
         with zipfile.ZipFile(self.src/'a.zip','w') as z:
             for k,v in items.items():z.writestr(k,v)
-    def summary(self):return json.loads((self.state/'run_summary.json').read_text())
+    def summary(self):return json.loads((self.state/'run_summary.json').read_text(encoding='utf-8'))
     def test_error_version_only(self):
         self.archive({'1.fb2':book(),'bad.fb2':b'broken'})
         self.engine().run('analyze')

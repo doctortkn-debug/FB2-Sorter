@@ -160,7 +160,7 @@ def diagnostic_export(state,out,mode='short',progress=None):
     if tmp.exists():raise FileExistsError(str(tmp))
     try:
         with legacy_lock(state),tempfile.TemporaryDirectory(prefix='fb2-backup-',dir=out.parent) as td:
-            if mode=='compact' and not (state/'run_summary.json').is_file():raise ValueError('Нет компактного отчёта RC2; выполните анализ проекта')
+            if mode=='compact' and not (state/'run_summary.json').is_file():raise ValueError('Нет компактного отчёта RC3; выполните анализ проекта')
             with zipfile.ZipFile(tmp,'w',zipfile.ZIP_DEFLATED,compresslevel=6,allowZip64=True) as z:
                 for n in files:
                     p=state/n

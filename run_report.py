@@ -2,10 +2,11 @@
 import json, os, tempfile
 
 def write_run_summary(engine, counts, candidates):
+    from engine import RELEASE
     db=engine.db; state=engine.state
     n,size=db.execute('SELECT COUNT(*),COALESCE(SUM(size),0) FROM exports').fetchone()
     pending=db.execute('SELECT COUNT(*) FROM plan p LEFT JOIN exports e ON e.uid=p.uid WHERE e.uid IS NULL OR e.path<>p.path OR e.size<>p.size OR e.level<>p.level').fetchone()[0]
-    result=dict(schema=1,release='4.1 RC2',run=engine.run_info,source=str(engine.src),destination=str(engine.dst),
+    result=dict(schema=1,release=RELEASE,run=engine.run_info,source=str(engine.src),destination=str(engine.dst),
         filters=dict(excluded=sorted(engine.excluded),russian_only=engine.russian_only,quality=engine.quality_profile,max_level=engine.max_level,output_format=engine.output_format,zip_level=engine.zip_level,limit=engine.limit,reserve=engine.reserve,review_languages=engine.review_languages,retry_errors=engine.retry_errors,series=sorted(engine.series)),
         counts=counts,registered_exports=n,registered_bytes=size,pending_in_database=pending,
         archive_errors=db.execute("SELECT COUNT(*) FROM sources WHERE error<>''").fetchone()[0],
@@ -23,8 +24,9 @@ def write_run_summary(engine, counts, candidates):
 
 def write_run_marker(engine):
     """Replace stale summary at operation start, under the project lock."""
+    from engine import RELEASE
     state=engine.state
-    result=dict(schema=1,release='4.1 RC2',run=engine.run_info,
+    result=dict(schema=1,release=RELEASE,run=engine.run_info,
         current_plan=None,current_verification=None,
         older_plan_available=(state/'plan.json').exists(),
         older_verification_available=(state/'verification.json').exists())

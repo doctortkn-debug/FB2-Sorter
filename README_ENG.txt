@@ -1,4 +1,6 @@
-﻿FB2 Sorter v4.1 RC2
+﻿FB2 Sorter v4.1 RC3
+
+RC3: fixed UTF-8 decoding in regression tests and the snapshot restoration test fixture; added a separate test of the Windows same-drive rejection. Production restore logic, schema 4.1.0 and error-review version are unchanged. RC2 CI: Linux 40/40, Windows 38/40; Windows RC3 CI and real two-volume restoration remain unverified. See TEST_RESULTS_RC3.txt.
 
 1. Purpose and scope
 
@@ -8,7 +10,7 @@ Primary formats: ZIP archives containing FB2, standalone FB2 and individual FB2.
 
 The resulting library is accessible in a normal file browser without the application or registration. The application does not download books. Keep source archives separately.
 
-RC2 status (release candidate, not stable): a complete Flibusta/Librusec transfer with v4.1, operation on Windows/exFAT and hundreds of thousands of files have not been validated. Tests were mainly run on small synthetic collections under Linux.
+RC3 status (release candidate, not stable): a complete Flibusta/Librusec transfer with v4.1, operation on Windows/exFAT and hundreds of thousands of files have not been validated. Tests were mainly run on small synthetic collections under Linux.
 
 2. Installation and interface
 
@@ -46,7 +48,7 @@ Deduplication considers content, metadata and images. It aims to retain differen
 
 Before updating, finish the previous process, make an application backup and verify the updated distribution. Do not modify archives during processing. Retain replaced originals outside the source folder.
 
-Import the old project under Reports / project: SQLite, ZIP/7z or the previous project folder. An external utility may be required for 7z. Select the existing library folder and correct volume; do not delete anything; explicitly select the imported-project filters profile (Фильтры импортированного проекта); current filters are not switched automatically. Check format, size limits and image profile. RC2 schema version is 4.1.0; v3.5.1 used 3.5.0. The v4.1-preview settings directory is retained for compatibility.
+Import the old project under Reports / project: SQLite, ZIP/7z or the previous project folder. An external utility may be required for 7z. Select the existing library folder and correct volume; do not delete anything; explicitly select the imported-project filters profile (Фильтры импортированного проекта); current filters are not switched automatically. Check format, size limits and image profile. RC3 schema version is 4.1.0; v3.5.1 used 3.5.0. The v4.1-preview settings directory is retained for compatibility.
 
 Start with Analysis only: it does not write books but updates the database and reports. An update checks registered files, not just failed sources. Then use Update library. Unchanged exported books are retained; historical versions and disappeared works are not automatically deleted. Changing the format of an existing project is blocked.
 
@@ -54,9 +56,9 @@ To stop, use Stop and wait for reports. After restarting, select the old databas
 
 Recalculate plan uses saved data; new archives or INPX require analysis. Verify library checks actual state against registered files.
 
-Error review and deferred books (RC2)
+Error review and deferred books (RC3)
 
-Separate error-review version. Remaining old failed FB2s are retried once on the next source analysis. The language-review version is unchanged; successful books are not re-read solely due to the error-review version. Ordinary source/filter changes still apply.
+Separate error-review version. Remaining old failed FB2s are retried once on the next source analysis if not already reviewed by algorithm 4.1-rc2-error1, retained in RC3. The language-review version is unchanged; successful books are not re-read solely due to the error-review version. Ordinary source/filter changes still apply.
 
 Deterministic FB2 preparation failures or FB2/ZIP plan-size mismatches for unexported books are deferred as retry; other writes continue. The deferred book remains pending in verification and is reanalyzed on the next run. Source SHA-256 mismatches, changes to sources, mismatches for previously exported files, insufficient space, destination changes, file conflicts and unknown failures remain blocking.
 
@@ -96,13 +98,13 @@ Key reports: plan.json, Итог.txt/HTML, books.csv, errors.csv, archives.csv, 
 
 Check report date and completeness, especially after cancellation. An old successful plan does not prove a new run succeeded. A diagnostic ZIP without SQLite is not a project backup.
 
-RC2 diagnostics
+RC3 diagnostics
 
 error_candidates.csv compares language, translators, series/number, publisher and year, records both source values, and distinguishes registered exports from sample candidates checked in the current completed audit. Up to eight examples, prioritizing registered files. Author/title matches are not proof of identical translation or edition. No automatic substitution.
 
 New run_summary.json: run ID, timestamps, mode/status, report generation status, filters, counts, current plan and verification, stale-result indicators, deferred records and candidate statistics. Legacy summary.json and other reports remain compatible. A running marker after an unexpected termination is not evidence of success.
 
-New Project and diagnostics action: Export compact RC2 summary, containing only run_summary.json and a manifest. Short, full and database backup exports remain available. Failed FB2 extraction includes retry records.
+Project and diagnostics action: Export compact RC3 summary, containing only run_summary.json and a manifest. Short, full and database backup exports remain available. Failed FB2 extraction includes retry records.
 
 9. Troubleshooting, limitations and safe rollout
 
@@ -110,9 +112,9 @@ If startup fails, check Python/Tcl/Tk and Install_Dependencies.bat. If analysis 
 
 If SHA-256 errors are found, do not manually replace damaged files before saving copies and checking the source. XML repair cannot recover missing literary text; a valid hash does not prove an edition is complete.
 
-Do not use RC2 on the only copy of a large library. Run a trial creation, stop, resume, update and verification cycle on a separate small collection. Compare hashes and reports.
+Do not use RC3 on the only copy of a large library. Run a trial creation, stop, resume, update and verification cycle on a separate small collection. Compare hashes and reports.
 
-RC2 results: 207 distinct passing tests, 247 executions, 40 modules passed in separate Linux/Python 3.13/Xvfb processes. Combined discovery aborted with a Tkinter cleanup error; all five new RC2 tests passed. See TEST_RESULTS_RC2.txt and TEST_LOG_RC2.txt. Other logs are historical. The real rejected v3.5.1 FB2 files were not included. Windows, exFAT, clean installation and full Flibusta/Librusec scale require separate testing.
+Historical RC2 results: 207 distinct passing tests, 247 executions, 40 modules passed in separate Linux/Python 3.13/Xvfb processes. Combined discovery aborted with a Tkinter cleanup error; all five new RC2 tests passed. See TEST_RESULTS_RC2.txt. Other logs are historical. The real rejected v3.5.1 FB2 files were not included. Windows, exFAT, clean installation and full Flibusta/Librusec scale require separate testing.
 
 The project prioritizes preservation and organization of FB2, not universal publishing layout. Full support for other archives and formats is not promised.
 
@@ -126,12 +128,12 @@ Do not choose the managed library or source archive folder. Export is independen
 
 11. Safe testing and migration from 3.5.1
 
-Preparation. Close the old application. Use its project backup action to save SQLite, and retain settings, source ZIPs and INPX. Extract RC2 separately. Never use the only copy of a completed library as a test destination.
+Preparation. Close the old application. Use its project backup action to save SQLite, and retain settings, source ZIPs and INPX. Extract RC3 separately. Never use the only copy of a completed library as a test destination.
 
 Trial project. Select a few source ZIPs from different years, matching INPX if available, and separate empty project and destination folders. Analyze, create, verify, stop and resume; then add another ZIP and update. Check that ordinary and large books open and that no unexplained duplicate writes occur.
 
 Import. Use Reports / project and the SQLite / ZIP / 7z project import action to import the 3.5.1 backup. Select the imported-project filters profile and check paths and settings. For analysis against the existing library, independently protect it from writes if the application and volume permit; otherwise use a separate copy. Do not run Update against the only working copy.
 
-Diagnostics. Preserve the original 3.5.1 report before analyzing in RC2. In the Project and diagnostics window opened by Reports / project, use Export compact RC2 summary. Compare current run status, filters, plan, errors and registered counts. Use the rejected-FB2 export action to extract failed sources in parts; test the extracted copies separately.
+Diagnostics. Preserve the original 3.5.1 report before analyzing in RC3. In the Project and diagnostics window opened by Reports / project, use Export compact RC3 summary. Compare current run status, filters, plan, errors and registered counts. Use the rejected-FB2 export action to extract failed sources in parts; test the extracted copies separately.
 
 Acceptance criteria. No unexplained loss of books, changes to literary text or hashes of previously saved files; deferred books appear in reports; subsequent analysis processes retry records correctly. Full SHA-256 + FB2 verification reads the entire registered library. Decide whether to update the working library only after successful tests and backups. A complete rebuild is not required.

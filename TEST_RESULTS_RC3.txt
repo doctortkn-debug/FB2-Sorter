@@ -1,0 +1,48 @@
+﻿FB2 Sorter 4.1 RC3 — validation / результаты испытаний
+
+Linux, Python 3.13.5, Xvfb. All 40 modules passed in separate processes, with up to 4 modules executed concurrently. 248 test executions (not necessarily distinct test cases). Targeted run: 10/10 tests passed with PYTHONUTF8=0 and PYTHONWARNDEFAULTENCODING=1. Python syntax compilation passed.
+RC2 CI first run: Linux 40/40 modules passed; Windows 38/40 passed (test_rc2 UTF-8 read error, test_restore412 same-drive fixture). Second RC2 run: Linux passed, Windows failed. RC3 Windows CI has not yet been run. Real Windows two-volume restoration, exFAT, and real full-library validation remain pending.
+Production restore412.py is byte-identical to RC2. The synthetic restore fixture simulates a non-Windows policy within a test-only scoped mock; the negative test simulates the Windows same-drive branch independently. No production safety rule was removed.
+
+Linux: 40/40 модулей прошли; 248 выполнений тестов (не обязательно уникальных). Целевые тесты: 10/10. Проверка синтаксиса пройдена. Windows CI RC3, реальное восстановление с двумя дисками, exFAT и полный перенос библиотеки ещё не проверены. Модуль restore412.py идентичен RC2; имитация политики ОС применяется исключительно внутри тестов.
+
+test_additional48: 7 executions, OK
+test_batch45: 6 executions, OK
+test_benchmark412: 3 executions, OK
+test_checksum42: 2 executions, OK
+test_defaults429: 1 executions, OK
+test_diagnostics413: 4 executions, OK
+test_engine: 9 executions, OK
+test_export417: 6 executions, OK
+test_filters420: 1 executions, OK
+test_formats47: 4 executions, OK
+test_history42: 28 executions, OK
+test_locale410: 2 executions, OK
+test_locale411: 3 executions, OK
+test_maintenance46: 3 executions, OK
+test_pdf418: 2 executions, OK
+test_performance44: 30 executions, OK
+test_publish430: 3 executions, OK
+test_rc2: 5 executions, OK
+test_reader414: 3 executions, OK
+test_reader415: 3 executions, OK
+test_reader421: 2 executions, OK
+test_reader422: 1 executions, OK
+test_reader423: 2 executions, OK
+test_reader424: 2 executions, OK
+test_reader_export416: 8 executions, OK
+test_reports419: 2 executions, OK
+test_restore412: 5 executions, OK
+test_scope426: 2 executions, OK
+test_selective431: 2 executions, OK
+test_sync49: 7 executions, OK
+test_timers427: 3 executions, OK
+test_v31: 8 executions, OK
+test_v32: 6 executions, OK
+test_v33: 12 executions, OK
+test_v34: 6 executions, OK
+test_v35: 7 executions, OK
+test_v351: 6 executions, OK
+test_v40: 12 executions, OK
+test_v41: 3 executions, OK
+test_zip43: 27 executions, OK

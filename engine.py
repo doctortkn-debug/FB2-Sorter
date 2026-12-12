@@ -19,7 +19,7 @@ from PIL import Image, ImageOps
 from lxml import etree as ET
 
 VERSION='4.1.0'
-RELEASE='4.1 RC2'
+RELEASE='4.1 RC3'
 ERROR_REVIEW_VERSION='4.1-rc2-error1'
 # Analysis algorithms are unchanged from 3.5; do not trigger a mass re-review.
 REVIEW_VERSION='3.5.0'
