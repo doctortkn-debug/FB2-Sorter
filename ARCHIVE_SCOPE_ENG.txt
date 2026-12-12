@@ -1,0 +1,3 @@
+Designed for Flibusta and Librusec archives (FB2). Compatibility with other book archives has not been tested.
+Primary formats: FB2, FB2.ZIP and ZIP archives containing FB2. EPUB/PDF support is limited.
+Synthetic archive tests do not establish compatibility with other real-world collections. A complete Flibusta/Librusec run with v4.1 has not been confirmed. Start with analysis and a test copy.

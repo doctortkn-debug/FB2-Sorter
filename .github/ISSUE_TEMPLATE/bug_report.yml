@@ -1,0 +1,22 @@
+name: Bug report / Ошибка
+description: Report reproducible software defects
+body:
+  - type: input
+    id: version
+    attributes:
+      label: FB2 Sorter version / Версия
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: OS, Python, filesystem / ОС, Python, файловая система
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps, expected and actual behavior / Шаги, ожидаемый и фактический результат
+      description: Remove private paths and data; use synthetic samples.
+    validations:
+      required: true

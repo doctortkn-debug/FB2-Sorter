@@ -1,0 +1,17 @@
+﻿FB2 Sorter v4.1 RC2
+Designed for Flibusta and Librusec archives (FB2). Compatibility with other book archives has not been tested.
+
+FB2 Sorter 4.1 RC2 — Quick start
+Windows: extract to a new folder, install Python 3.11 or 3.12 (64-bit, with Tcl/Tk), run Start_FB2_Sorter.bat. Initial dependency installation may require internet.
+Select ENG in the Processing tab. The main interface and Library browser have partial English localization. Some dialogs, dynamic messages and reports remain Russian.
+Select source ZIP folder, destination and optional INPX. Start with Analyze only. Review capacity and filters before creating a library. FB2 and FB2.ZIP are the primary formats. Keep original archives. Do not use a production project for RC2 testing.
+For TXT catalog: Library > select folder > TXT catalog. English headings follow the selected interface language; book names remain unchanged.
+PDF/EPUB import is separate; text conversion is experimental and may lose images, layout or text. Originals remain intact. See README_ENG.txt for detailed Russian limitations.
+
+Optionally run Install_Dependencies.bat to install and validate dependencies in the local .venv. Python with Tcl/Tk must already be installed.
+
+New library: use a separate empty folder, not the drive root (hidden system files may exist). Update or resume: use the existing library folder and project database; do not delete anything.
+Third tab: INPX search (up to 1000 results), multiselect, FB2/FB2.ZIP export preserving FB2 bytes, flat or structured folders. Choose a separate folder outside the managed library. Direct reading and managed database import are not implemented yet.
+
+Migration from 3.5.1: close the old version, make a project SQLite backup, import it via Reports / project and select the imported-project filters profile. Start with Analysis only on a project copy; do not update the only completed library.
+RC2 retries old errors once; local preparation failures may be deferred as retry until the next analysis. Critical errors block writes. Use Reports / project > Export compact RC2 summary to share results. See README_ENG section 11 for the test procedure. RC2 is not a stable release.

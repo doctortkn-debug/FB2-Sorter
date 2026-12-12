@@ -1,0 +1,412 @@
+{
+  "authors": [
+    {
+      "canonical": "Брэдбери, Рэй Дуглас",
+      "variants": [
+        "Брэдбери, Рэй",
+        "Бредбери, Рэй",
+        "Бредбери, Рэй Дуглас",
+        "Рэя Брэдбери, Рэй",
+        "Бредбері, Рей Дуглас",
+        "Бредбері, Рей"
+      ],
+      "source": "https://fantlab.ru/autor7"
+    },
+    {
+      "canonical": "Саймак, Клиффорд Дональд",
+      "variants": [
+        "Саймак, Клиффорд",
+        "Саймак, Клиффорд Д.",
+        "Саймак, Клиффоpд",
+        "Саймак, Клиффорд Доналд"
+      ],
+      "source": "https://fantlab.ru/autor5"
+    },
+    {
+      "canonical": "Азимов, Айзек",
+      "variants": [
+        "Айзек, Азимов",
+        "Айзек Азимов, Айзек"
+      ],
+      "source": "https://fantlab.ru/autor6"
+    },
+    {
+      "canonical": "Толкин, Джон Рональд Руэл",
+      "variants": [
+        "Толкин, Джон Роналд Руэл",
+        "Толкиен, Джон Рональд Руэл",
+        "Толкиен, Джон Роналд Руэл",
+        "Толкиен, Джон Рональд",
+        "Толкиен, Джон Рональд Роуэл",
+        "Толкин, Джон Р. Р.",
+        "Толкин, Джон Р.Р.",
+        "Толкин, Д. Р.Р."
+      ],
+      "source": "https://ast.ru/authors/tolkin-dzhon-ronald-ruel-000015133/"
+    },
+    {
+      "canonical": "Лесков, Николай Семёнович",
+      "variants": [
+        "Лесков, Николай Семенович"
+      ],
+      "source": "https://ru.wikisource.org/wiki/Автор:Николай_Семёнович_Лесков"
+    },
+    {
+      "canonical": "Буссенар, Луи Анри",
+      "variants": [
+        "Буссенар, Луи"
+      ],
+      "source": "https://libsmr.ru/card/num/96838"
+    },
+    {
+      "canonical": "Крапивин, Владислав Петрович",
+      "variants": [
+        "Крапивин, Владислав"
+      ],
+      "source": "https://www.rusf.ru/vk/biblio/biblio_01.htm"
+    },
+    {
+      "canonical": "Лавкрафт, Говард Филлипс",
+      "variants": [
+        "Лавкрафт, Говард Филипс"
+      ],
+      "source": "https://fantlab.ru/edition10119"
+    },
+    {
+      "canonical": "Дойл, Артур Конан",
+      "variants": [
+        "Дойль, Артур Конан",
+        "Конан Дойл, Артур",
+        "Конан Дойл, Артур Игнатиус"
+      ],
+      "source": "https://fantlab.ru/autor939"
+    },
+    {
+      "canonical": "Ле Гуин, Урсула Крёбер",
+      "variants": [
+        "Ле Гуин, Урсула"
+      ],
+      "source": "https://fantlab.ru/autor11"
+    },
+    {
+      "canonical": "Герберт, Фрэнк",
+      "variants": [
+        "Херберт, Фрэнк"
+      ],
+      "source": "https://fantlab.ru/edition8383/bcases?asbc=290908"
+    }
+  ],
+  "series": [
+    {
+      "canonical": "Warhammer 40 000",
+      "variants": [
+        "Warhammer 40000",
+        "Warhammer 40,000",
+        "Warhammer 40, 000",
+        "Warhammer 40.000",
+        "Warhammer 40K",
+        "Warhammer 40000 [Межавторский цикл]"
+      ],
+      "source": "https://fantlab.ru/work40000?sort=date"
+    },
+    {
+      "canonical": "Ересь Хоруса",
+      "variants": [
+        "Horus Heresy",
+        "The Horus Heresy",
+        "Warhammer 40000. Ересь Хоруса",
+        "Warhammer 40 000- Ересь Гора",
+        "Warhammer 40000: Ересь Хоруса",
+        "Warhammer 40000: Horus Heresy",
+        "Warhammer 40000: Ересь Гора"
+      ],
+      "source": "https://fantlab.ru/work40000?sort=date"
+    },
+    {
+      "canonical": "Осада Терры",
+      "variants": [
+        "Siege of Terra"
+      ],
+      "source": "https://fantlab.ru/work40000?sort=date"
+    },
+    {
+      "canonical": "Примархи",
+      "variants": [
+        "The Primarchs",
+        "Ересь Хоруса: Примархи"
+      ],
+      "source": "https://fantlab.ru/work40000?sort=date"
+    },
+    {
+      "canonical": "Warhammer 40 000: Кайафас Каин",
+      "variants": [
+        "Warhammer 40000. Кайафас Каин"
+      ],
+      "source": "https://fantlab.ru/work37619"
+    },
+    {
+      "canonical": "Warhammer 40 000: Серые рыцари",
+      "variants": [
+        "Warhammer 40 000 Серые Рыцари"
+      ],
+      "source": "https://fantlab.ru/work40000?sort=date"
+    },
+    {
+      "canonical": "Warhammer 40 000: Кровавые Ангелы",
+      "variants": [
+        "Warhammer 40000, Кровавые Ангелы"
+      ],
+      "source": "https://fantlab.ru/work40000?sort=date"
+    },
+    {
+      "canonical": "Warhammer 40 000: Эйзенхорн",
+      "variants": [
+        "Warhammer 40.000- Эйзенхорн"
+      ],
+      "source": "https://fantlab.ru/work40000?sort=date"
+    },
+    {
+      "canonical": "Warhammer 40 000: Зарево войны",
+      "variants": [
+        "Warhammer 40.000- Зарево войны"
+      ],
+      "source": "https://fantlab.ru/work40000?sort=date"
+    },
+    {
+      "canonical": "Warhammer 40 000: Антологии",
+      "variants": [
+        "Warhammer 40.000- Антологии"
+      ],
+      "source": "https://fantlab.ru/work40000?sort=date"
+    },
+    {
+      "canonical": "Warhammer Fantasy",
+      "variants": [
+        "Warhammer Fantasy Battle",
+        "Warhammer Fantasy Battles",
+        "Warhammer FB"
+      ],
+      "source": "https://fantlab.ru/work40000?sort=date"
+    },
+    {
+      "canonical": "Warhammer Fantasy: Liber Chaotica",
+      "variants": [
+        "Warhammer FB- Liber Chaotica",
+        "Warhammer- Liber Chaotica"
+      ],
+      "source": "https://fantlab.ru/work40000?sort=date"
+    },
+    {
+      "canonical": "Гарри Поттер (перевод Росмэн)",
+      "variants": [
+        "Гарри Поттер [перевод Росмэн]"
+      ],
+      "source": "https://azbooka.ru/serie/garri-potter"
+    }
+  ],
+  "universes": [
+    {
+      "path": [
+        "Warhammer 40 000",
+        "Вне уточнённых циклов"
+      ],
+      "labels": [
+        "Warhammer 40 000"
+      ],
+      "source": "https://fantlab.ru/work40000?sort=date"
+    },
+    {
+      "path": [
+        "Warhammer 40 000",
+        "Ересь Хоруса"
+      ],
+      "labels": [
+        "Ересь Хоруса"
+      ],
+      "source": "https://fantlab.ru/work40000?sort=date"
+    },
+    {
+      "path": [
+        "Warhammer 40 000",
+        "Осада Терры"
+      ],
+      "labels": [
+        "Осада Терры"
+      ],
+      "source": "https://fantlab.ru/work40000?sort=date"
+    },
+    {
+      "path": [
+        "Warhammer 40 000",
+        "Примархи"
+      ],
+      "labels": [
+        "Примархи"
+      ],
+      "source": "https://fantlab.ru/work40000?sort=date"
+    },
+    {
+      "path": [
+        "Warhammer 40 000",
+        "Кайафас Каин"
+      ],
+      "labels": [
+        "Warhammer 40 000: Кайафас Каин"
+      ],
+      "source": "https://fantlab.ru/work40000?sort=date"
+    },
+    {
+      "path": [
+        "Warhammer 40 000",
+        "Серые рыцари"
+      ],
+      "labels": [
+        "Warhammer 40 000: Серые рыцари"
+      ],
+      "source": "https://fantlab.ru/work40000?sort=date"
+    },
+    {
+      "path": [
+        "Warhammer 40 000",
+        "Кровавые Ангелы"
+      ],
+      "labels": [
+        "Warhammer 40 000: Кровавые Ангелы"
+      ],
+      "source": "https://fantlab.ru/work40000?sort=date"
+    },
+    {
+      "path": [
+        "Warhammer 40 000",
+        "Эйзенхорн"
+      ],
+      "labels": [
+        "Warhammer 40 000: Эйзенхорн"
+      ],
+      "source": "https://fantlab.ru/work40000?sort=date"
+    },
+    {
+      "path": [
+        "Warhammer 40 000",
+        "Зарево войны"
+      ],
+      "labels": [
+        "Warhammer 40 000: Зарево войны"
+      ],
+      "source": "https://fantlab.ru/work40000?sort=date"
+    },
+    {
+      "path": [
+        "Warhammer 40 000",
+        "Антологии"
+      ],
+      "labels": [
+        "Warhammer 40 000: Антологии"
+      ],
+      "source": "https://fantlab.ru/work40000?sort=date"
+    },
+    {
+      "path": [
+        "Warhammer Fantasy",
+        "Вне уточнённых циклов"
+      ],
+      "labels": [
+        "Warhammer Fantasy"
+      ],
+      "source": "https://fantlab.ru/work40000?sort=date"
+    },
+    {
+      "path": [
+        "Warhammer Fantasy",
+        "Liber Chaotica"
+      ],
+      "labels": [
+        "Warhammer Fantasy: Liber Chaotica"
+      ],
+      "source": "https://fantlab.ru/work40000?sort=date"
+    },
+    {
+      "path": [
+        "Warhammer Age of Sigmar",
+        "Вне уточнённых циклов"
+      ],
+      "labels": [
+        "Warhammer: Age of Sigmar",
+        "Warhammer Age of Sigmar"
+      ],
+      "source": "https://fantlab.ru/work40000?sort=date"
+    }
+  ],
+  "editorial": [
+    {
+      "author": "Толстой, Лев Николаевич",
+      "series": "Весь Толстой в один клик",
+      "source": "https://tolstoy.ru/projects/tolstoy-in-one-click/"
+    }
+  ],
+  "works": [
+    {
+      "author": "Роулинг, Джоан Кэтлин",
+      "titles": [
+        "Гарри Поттер и философский камень"
+      ],
+      "series": "Гарри Поттер",
+      "number": 1,
+      "source": "https://azbooka.ru/books/garri-potter-komplekt-iz-7-knig-v-futlyare-hhjp"
+    },
+    {
+      "author": "Роулинг, Джоан Кэтлин",
+      "titles": [
+        "Гарри Поттер и тайная комната"
+      ],
+      "series": "Гарри Поттер",
+      "number": 2,
+      "source": "https://azbooka.ru/books/garri-potter-komplekt-iz-7-knig-v-futlyare-hhjp"
+    },
+    {
+      "author": "Роулинг, Джоан Кэтлин",
+      "titles": [
+        "Гарри Поттер и узник азкабана"
+      ],
+      "series": "Гарри Поттер",
+      "number": 3,
+      "source": "https://azbooka.ru/books/garri-potter-komplekt-iz-7-knig-v-futlyare-hhjp"
+    },
+    {
+      "author": "Роулинг, Джоан Кэтлин",
+      "titles": [
+        "Гарри Поттер и кубок огня"
+      ],
+      "series": "Гарри Поттер",
+      "number": 4,
+      "source": "https://azbooka.ru/books/garri-potter-komplekt-iz-7-knig-v-futlyare-hhjp"
+    },
+    {
+      "author": "Роулинг, Джоан Кэтлин",
+      "titles": [
+        "Гарри Поттер и орден феникса"
+      ],
+      "series": "Гарри Поттер",
+      "number": 5,
+      "source": "https://azbooka.ru/books/garri-potter-komplekt-iz-7-knig-v-futlyare-hhjp"
+    },
+    {
+      "author": "Роулинг, Джоан Кэтлин",
+      "titles": [
+        "Гарри Поттер и принц-полукровка"
+      ],
+      "series": "Гарри Поттер",
+      "number": 6,
+      "source": "https://azbooka.ru/books/garri-potter-komplekt-iz-7-knig-v-futlyare-hhjp"
+    },
+    {
+      "author": "Роулинг, Джоан Кэтлин",
+      "titles": [
+        "Гарри Поттер и дары смерти"
+      ],
+      "series": "Гарри Поттер",
+      "number": 7,
+      "source": "https://azbooka.ru/books/garri-potter-komplekt-iz-7-knig-v-futlyare-hhjp"
+    }
+  ]
+}

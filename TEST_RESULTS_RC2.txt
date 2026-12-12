@@ -1,0 +1,48 @@
+﻿FB2 Sorter 4.1 RC2 — test results / результаты испытаний
+Linux, Python 3.13, Xvfb; 40 test modules executed in separate processes.
+247 test executions; 207 distinct passing test IDs (some modules import tests from other modules).
+All 40 separate module runs returned exit code 0.
+New RC2-specific tests: 5 passed. Python syntax compilation: passed.
+The initial combined unittest discovery run aborted with a Tkinter cleanup/thread error (Tcl_AsyncDelete); isolated module runs passed.
+No native Windows/exFAT or real 606k-book library test. No real rejected FB2 set from the 3.5.1 audit was supplied in this source package; regression fixtures are synthetic.
+
+test_additional48: 7 executions, OK
+test_batch45: 6 executions, OK
+test_benchmark412: 3 executions, OK
+test_checksum42: 2 executions, OK
+test_defaults429: 1 executions, OK
+test_diagnostics413: 4 executions, OK
+test_engine: 9 executions, OK
+test_export417: 6 executions, OK
+test_filters420: 1 executions, OK
+test_formats47: 4 executions, OK
+test_history42: 28 executions, OK
+test_locale410: 2 executions, OK
+test_locale411: 3 executions, OK
+test_maintenance46: 3 executions, OK
+test_pdf418: 2 executions, OK
+test_performance44: 30 executions, OK
+test_publish430: 3 executions, OK
+test_rc2: 5 executions, OK
+test_reader414: 3 executions, OK
+test_reader415: 3 executions, OK
+test_reader421: 2 executions, OK
+test_reader422: 1 executions, OK
+test_reader423: 2 executions, OK
+test_reader424: 2 executions, OK
+test_reader_export416: 8 executions, OK
+test_reports419: 2 executions, OK
+test_restore412: 4 executions, OK
+test_scope426: 2 executions, OK
+test_selective431: 2 executions, OK
+test_sync49: 7 executions, OK
+test_timers427: 3 executions, OK
+test_v31: 8 executions, OK
+test_v32: 6 executions, OK
+test_v33: 12 executions, OK
+test_v34: 6 executions, OK
+test_v35: 7 executions, OK
+test_v351: 6 executions, OK
+test_v40: 12 executions, OK
+test_v41: 3 executions, OK
+test_zip43: 27 executions, OK
